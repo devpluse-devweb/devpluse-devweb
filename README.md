@@ -1,9 +1,22 @@
 # Alireza Kazemi
 
-Web developer behind [DevPluse](https://devpluse.ir). I use this space to share what I build and what I learn along the way.
+**Web developer · [DevPluse](https://devpluse.ir)**
 
-## Get in touch
+I build websites and AI agents. For custom web applications, I use Vue and Nuxt for the interface and Django for the backend. For sites that clients want to edit themselves, I use WordPress and Elementor.
 
-For project inquiries, message me on [WhatsApp](https://wa.me/989197703747) or [Telegram](https://t.me/A_kg80).
+## What I build
 
-[Instagram · @alirezakazemii.80](https://www.instagram.com/alirezakazemii.80/)
+| Focus | Tools and work |
+| --- | --- |
+| Frontend | Interactive pages and reusable components with Vue and Nuxt |
+| Backend | Web applications and APIs with Python and Django |
+| WordPress | Editable websites and landing pages with Elementor |
+| AI agents | Agents that automate tasks in web workflows |
+
+## دربارهٔ من
+
+<p dir="rtl">من علیرضا کاظمی‌ام. در <a href="https://devpluse.ir">DevPluse</a> وب‌سایت و وب‌اپلیکیشن می‌سازم و روی خودکارسازی کارهای تکراری با ایجنت‌های هوش مصنوعی کار می‌کنم. برای صحبت دربارهٔ پروژه‌تون، توی تلگرام یا واتساپ پیام بدید.</p>
+
+## Contact
+
+[Website](https://devpluse.ir) · [Telegram](https://t.me/A_kg80) · [WhatsApp](https://wa.me/989197703747) · [Instagram](https://www.instagram.com/alirezakazemii.80/)
