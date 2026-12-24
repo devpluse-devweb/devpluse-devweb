@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+  <title id="title">Alireza Kazemi — DevPluse</title>
+  <desc id="desc">Web development and AI agents. Three glass layers with a code symbol on a midnight blue background.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#0a1422"/><stop offset="1" stop-color="#112c40"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#009793" stop-opacity=".48"/><stop offset="1" stop-color="#0a2737" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#63ffdb"/><stop offset=".48" stop-color="#24c9c1"/><stop offset="1" stop-color="#2174b8"/></linearGradient>
+    <linearGradient id="rim"><stop stop-color="#1c698b"/><stop offset=".5" stop-color="#95ffec"/><stop offset="1" stop-color="#2685ae"/></linearGradient>
+    <pattern id="mesh" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 20 40 0 80 20 40 40Z" fill="none" stroke="#69e5e3" stroke-width=".8" opacity=".15"/></pattern>
+    <path id="tile" d="M-148 6 Q-160 0 -148 -6 L-12 -74 Q0 -80 12 -74 L148 -6 Q160 0 148 6 L12 74 Q0 80 -12 74Z"/>
+    <clipPath id="frame"><rect width="1200" height="368" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="368" fill="url(#sky)"/>
+    <ellipse cx="950" cy="180" rx="370" ry="310" fill="url(#light)"/>
+    <path d="M640 0H1200V368H640Z" fill="url(#mesh)"/>
+    <g transform="translate(940 122)" stroke-linejoin="round">
+      <g fill="none" stroke="#57dfd4" opacity=".65" stroke-dasharray="3 7"><path d="M-154 0V125 M154 0V125 M0 77V201 M0 -77V-125"/></g>
+      <g stroke="url(#rim)" stroke-width="2">
+        <use href="#tile" y="132" fill="#153d63"/><use href="#tile" y="124" fill="#15526d"/>
+        <use href="#tile" y="70" fill="#12526f"/><use href="#tile" y="62" fill="#178e97"/>
+        <use href="#tile" y="9" fill="#127683"/><use href="#tile" fill="url(#glass)" stroke="#9bfff0"/>
+      </g>
+      <path d="M-40 -19 -79 0 -40 19 M40 -19 79 0 40 19 M22 -30 -22 30" fill="none" stroke="#062539" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path fill="#61edd3" d="M67 71h10V60h10v11h11v10H87v11H77V81H67Z"/>
+      <text x="115" y="85" font-size="26" font-weight="700" letter-spacing="5" fill="#69eed7">DEVPLUSE</text>
+      <text x="62" y="203" font-size="82" font-weight="700" letter-spacing="-3" fill="#f5faff">Alireza Kazemi</text>
+      <text x="68" y="273" font-size="32" fill="#c3d8e6">Web Development <tspan fill="#67e7d4"> / </tspan> AI Agents</text>
+    </g>
+  </g>
+</svg>
