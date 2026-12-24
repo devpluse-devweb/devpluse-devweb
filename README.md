@@ -1,22 +1,52 @@
-# Alireza Kazemi
+[![Alireza Kazemi · DevPluse · Web Development and AI Agents](./devpluse.svg)](https://devpluse.ir)
 
-**Web developer · [DevPluse](https://devpluse.ir)**
-
-I build websites and AI agents. For custom web applications, I use Vue and Nuxt for the interface and Django for the backend. For sites that clients want to edit themselves, I use WordPress and Elementor.
+<p align="center"><a href="https://devpluse.ir"><strong>DevPluse</strong></a>　·　<a href="https://t.me/A_kg80">Telegram</a>　·　<a href="https://wa.me/989197703747">WhatsApp</a>　·　<a href="https://www.instagram.com/alirezakazemii.80/">Instagram</a></p>
 
 ## What I build
 
-| Focus | Tools and work |
-| --- | --- |
-| Frontend | Interactive pages and reusable components with Vue and Nuxt |
-| Backend | Web applications and APIs with Python and Django |
-| WordPress | Editable websites and landing pages with Elementor |
-| AI agents | Agents that automate tasks in web workflows |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## دربارهٔ من
+**Frontend**
 
-<p dir="rtl">من علیرضا کاظمی‌ام. در <a href="https://devpluse.ir">DevPluse</a> وب‌سایت و وب‌اپلیکیشن می‌سازم و روی خودکارسازی کارهای تکراری با ایجنت‌های هوش مصنوعی کار می‌کنم. برای صحبت دربارهٔ پروژه‌تون، توی تلگرام یا واتساپ پیام بدید.</p>
+`Vue` `Nuxt`
 
-## Contact
+I build interactive pages from reusable components.
 
-[Website](https://devpluse.ir) · [Telegram](https://t.me/A_kg80) · [WhatsApp](https://wa.me/989197703747) · [Instagram](https://www.instagram.com/alirezakazemii.80/)
+</td>
+<td width="50%" valign="top">
+
+**Backend**
+
+`Python` `Django`
+
+I build APIs that connect web interfaces to application data.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Websites**
+
+`WordPress` `Elementor`
+
+I design landing pages that clients can update themselves.
+
+</td>
+<td valign="top">
+
+**AI agents**
+
+`AI` `Automation`
+
+I build agents to automate repetitive tasks in web applications.
+
+</td>
+</tr>
+</table>
+
+<h2 dir="rtl">دربارهٔ من</h2>
+
+<p dir="rtl">من علیرضا کاظمی‌ام. در <a href="https://devpluse.ir">DevPluse</a> وب‌سایت و وب‌اپلیکیشن می‌سازم و با ایجنت‌های هوش مصنوعی کارهای تکراری رو خودکار می‌کنم. برای صحبت دربارهٔ پروژه‌تون، توی <a href="https://t.me/A_kg80">تلگرام</a> یا <a href="https://wa.me/989197703747">واتساپ</a> پیام بدید.</p>
